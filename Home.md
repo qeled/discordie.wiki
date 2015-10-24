@@ -1,9 +1,7 @@
-Discordie
-<br>
 A Node.js module providing a set of interfaces to interact with Discord API.
 <br>
 ### Example
-`var Discordie = require("discordie");
+```var Discordie = require("discordie");
 
 var auth = {
   email: "discordie@example.com",
@@ -31,4 +29,4 @@ client.Dispatcher.on(Discordie.Events.MESSAGE_CREATE, (e) => {
   if (e.message.content == "ping") {
     e.message.channel.sendMessage("pong");
   }
-});`
+});```
