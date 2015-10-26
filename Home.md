@@ -1,33 +1,43 @@
-Discordie
+# Discordie
+
 A Node.js module providing a set of interfaces to interact with Discord API.
 
-Requires at least Node.js 4.0.0.
+**Requires at least Node.js 4.0.0.**
 
-This module is in development. Things MAY and WILL break.
+This module is in development. Some things may break.
 
-Join #node_discordie in Discord API.
+Join [#node_discordie](https://discord.gg/0SBTUU1wZTWO5NWd) in [Discord API](https://discord.gg/0SBTUU1wZTWO5NWd).
 
-Fully Implemented
+## Fully Implemented
 
-Role and channel permission management API
-Message management API
-Member management API (kicking, banning, etc.)
-Direct messages API
-(WIP, currently in process of refactoring) Voice encoding, sending, decoding and receiving (audio streaming example: examples/massive.js)
-Mostly Implemented
+* Role and channel permission management API
+* Message management API
+* Member management API (kicking, banning, etc.)
+* Direct messages API
+* Voice encoding, sending, decoding and receiving
+(audio streaming example: [`examples/massive.js`](https://github.com/qeled/discordie/blob/master/examples/massive.js))
 
-Guild (server) and channel management API
-No member pruning yet
-Local user profile (username change, statuses)
-No proper API for uploading avatars and guild icons yet
-Documentation
+## Mostly Implemented
+
+* Guild (server) and channel management API
+ * No member pruning yet
+* Local user profile (username change, statuses)
+ * No proper API for uploading avatars and guild icons yet
+
+## Planned
+
+* Stream interfaces
+* Channel and role reordering
+
+## Documentation
 
 Currently only inline documentation in files:
+* `lib/interfaces/*.js`
+* `lib/index.js`
 
-lib/interfaces/*.js
-lib/index.js
-Example
+## Example
 
+```js
 var Discordie = require("discordie");
 
 var auth = {
@@ -57,30 +67,33 @@ client.Dispatcher.on(Discordie.Events.MESSAGE_CREATE, (e) => {
     e.message.channel.sendMessage("pong");
   }
 });
-Links
+```
 
-.NET:
+## Links
 
-Discord.Net
+##### .NET:
+[Discord.Net](https://github.com/RogueException/Discord.Net)
 
-DiscordSharp
+[DiscordSharp](https://github.com/Luigifan/DiscordSharp)
 
-Node.js
+##### Node.js
+[discord.io](https://github.com/izy521/node-discord)
 
-discord.io
+[discord.js](https://github.com/hydrabolt/discord.js)
 
-discord.js
+##### Java:
+[Discord4J](https://github.com/nerd/Discord4J)
 
-Java:
+##### Python
+[discord.py](https://github.com/Rapptz/discord.py)
 
-Discord4J
+##### Ruby
+[discordrb](https://github.com/meew0/discordrb)
 
-Python
 
-discord.py
+## TODO
 
-Ruby
-
-discordrb
-
-TODO
+* Voice interfaces
+* Member pruning
+* Account creation (?)
+* WebRTC transport implementation (?)
